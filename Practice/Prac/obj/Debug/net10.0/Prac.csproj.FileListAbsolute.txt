@@ -1,0 +1,14 @@
+C:\Users\kiell\Desktop\Practice\Practice\Prac\bin\Debug\net10.0\Prac.exe
+C:\Users\kiell\Desktop\Practice\Practice\Prac\bin\Debug\net10.0\Prac.deps.json
+C:\Users\kiell\Desktop\Practice\Practice\Prac\bin\Debug\net10.0\Prac.runtimeconfig.json
+C:\Users\kiell\Desktop\Practice\Practice\Prac\bin\Debug\net10.0\Prac.dll
+C:\Users\kiell\Desktop\Practice\Practice\Prac\bin\Debug\net10.0\Prac.pdb
+C:\Users\kiell\Desktop\Practice\Practice\Prac\obj\Debug\net10.0\Prac.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiell\Desktop\Practice\Practice\Prac\obj\Debug\net10.0\Prac.AssemblyInfoInputs.cache
+C:\Users\kiell\Desktop\Practice\Practice\Prac\obj\Debug\net10.0\Prac.AssemblyInfo.cs
+C:\Users\kiell\Desktop\Practice\Practice\Prac\obj\Debug\net10.0\Prac.csproj.CoreCompileInputs.cache
+C:\Users\kiell\Desktop\Practice\Practice\Prac\obj\Debug\net10.0\Prac.dll
+C:\Users\kiell\Desktop\Practice\Practice\Prac\obj\Debug\net10.0\refint\Prac.dll
+C:\Users\kiell\Desktop\Practice\Practice\Prac\obj\Debug\net10.0\Prac.pdb
+C:\Users\kiell\Desktop\Practice\Practice\Prac\obj\Debug\net10.0\Prac.genruntimeconfig.cache
+C:\Users\kiell\Desktop\Practice\Practice\Prac\obj\Debug\net10.0\ref\Prac.dll
